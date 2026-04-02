@@ -57,7 +57,3 @@ Welcome to my Data Science and Machine Learning portfolio! This repository conta
 ## 💡 Key Takeaways
 Throughout this internship, I developed a strong intuition for the end-to-end data science pipeline. I learned that model building is only a fraction of the job; rigorous data inspection, preventing data leakage during scaling, handling class imbalances, and mathematically interpreting evaluation metrics (like why R-squared fails in classification) are what truly drive actionable AI solutions.
 
-## 🚀 How to Run
-1. Clone the repository: `git clone [Your Repository URL Here]`
-2. Ensure you have the required libraries installed (`pip install pandas scikit-learn tensorflow nltk matplotlib seaborn`).
-3. Run the individual Jupyter Notebooks (`.ipynb`) sequentially to view the data pipelines and model outputs.
